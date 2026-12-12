@@ -1,0 +1,18 @@
+# M32 Traffic Object Detection — Python Environment (Python 3.10–3.12)
+#
+# GPU setup (NVIDIA CUDA 12.8 — e.g. RTX 4070 / Colab):
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements.txt
+#
+# CPU-only setup (Intel CPU + OpenVINO INT8 acceleration — no GPU required):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+ultralytics==8.4.214
+openvino==2026.5.1
+nncf==3.5.0
+opencv-python>=4.9.0
+numpy>=2.0.0
+pyyaml>=6.0
+matplotlib>=3.9.0
+scipy>=1.13.0

@@ -1,0 +1,17 @@
+# Exclude large binaries and local artifacts from Git `main` (distributed via Google Drive)
+weights/*.pt
+weights/*_openvino_model/
+docs/reports/*.pptx
+docs/reports/*.docx
+
+# Runtime & Python artifacts
+outputs/
+_smoke_*/
+runs/
+__pycache__/
+*.py[cod]
+*.cache
+.venv/
+venv/
+.DS_Store
+Thumbs.db

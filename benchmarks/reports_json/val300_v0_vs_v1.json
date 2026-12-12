@@ -1,0 +1,205 @@
+{
+  "n_imgs": 300,
+  "n_boxes": 2634,
+  "V0_y26l_960": {
+    "mAP50_95": 0.4521,
+    "mAP50": 0.6044,
+    "precision": 0.6979,
+    "recall": 0.6177,
+    "speed_ms": 12.26,
+    "per_class": {
+      "pedestrian": {
+        "mAP50_95": 0.5934,
+        "mAP50": 0.7741,
+        "precision": 0.6049,
+        "recall": 0.8198
+      },
+      "bicycle": {
+        "mAP50_95": 0.351,
+        "mAP50": 0.5348,
+        "precision": 0.6997,
+        "recall": 0.4243
+      },
+      "car": {
+        "mAP50_95": 0.7127,
+        "mAP50": 0.8849,
+        "precision": 0.8056,
+        "recall": 0.7904
+      },
+      "motorcycle": {
+        "mAP50_95": 0.7077,
+        "mAP50": 0.995,
+        "precision": 1.0,
+        "recall": 0.9726
+      },
+      "bus": {
+        "mAP50_95": 0.4986,
+        "mAP50": 0.6064,
+        "precision": 0.6222,
+        "recall": 0.6579
+      },
+      "train": {
+        "mAP50_95": 0.0,
+        "mAP50": 0.0,
+        "precision": 1.0,
+        "recall": 0.0
+      },
+      "truck": {
+        "mAP50_95": 0.4936,
+        "mAP50": 0.5924,
+        "precision": 0.4546,
+        "recall": 0.62
+      },
+      "traffic light": {
+        "mAP50_95": 0.2596,
+        "mAP50": 0.4473,
+        "precision": 0.3958,
+        "recall": 0.6566
+      }
+    },
+    "mAP50_95_all10_effective": 0.3617,
+    "mAP50_all10_effective": 0.4835
+  },
+  "V1_best_y26l_960": {
+    "mAP50_95": 0.6426,
+    "mAP50": 0.7375,
+    "precision": 0.5436,
+    "recall": 0.8209,
+    "speed_ms": 11.91,
+    "per_class": {
+      "pedestrian": {
+        "mAP50_95": 0.7441,
+        "mAP50": 0.8657,
+        "precision": 0.6671,
+        "recall": 0.8889
+      },
+      "rider": {
+        "mAP50_95": 0.3508,
+        "mAP50": 0.4455,
+        "precision": 0.5315,
+        "recall": 0.5
+      },
+      "car": {
+        "mAP50_95": 0.8499,
+        "mAP50": 0.9474,
+        "precision": 0.6904,
+        "recall": 0.9669
+      },
+      "truck": {
+        "mAP50_95": 0.5649,
+        "mAP50": 0.6525,
+        "precision": 0.4898,
+        "recall": 0.7107
+      },
+      "bus": {
+        "mAP50_95": 0.49,
+        "mAP50": 0.5623,
+        "precision": 0.4265,
+        "recall": 0.7368
+      },
+      "train": {
+        "mAP50_95": 0.995,
+        "mAP50": 0.995,
+        "precision": 0.711,
+        "recall": 1.0
+      },
+      "motorcycle": {
+        "mAP50_95": 0.6768,
+        "mAP50": 0.83,
+        "precision": 0.4458,
+        "recall": 1.0
+      },
+      "bicycle": {
+        "mAP50_95": 0.4727,
+        "mAP50": 0.5551,
+        "precision": 0.4236,
+        "recall": 0.6818
+      },
+      "traffic light": {
+        "mAP50_95": 0.6194,
+        "mAP50": 0.7709,
+        "precision": 0.5052,
+        "recall": 0.8916
+      },
+      "traffic sign": {
+        "mAP50_95": 0.6622,
+        "mAP50": 0.7503,
+        "precision": 0.5446,
+        "recall": 0.8322
+      }
+    },
+    "mAP50_95_8common": 0.6766,
+    "mAP50_8common": 0.7724
+  },
+  "V1_y26m_960": {
+    "mAP50_95": 0.4111,
+    "mAP50": 0.5751,
+    "precision": 0.7329,
+    "recall": 0.5423,
+    "speed_ms": 9.2,
+    "per_class": {
+      "pedestrian": {
+        "mAP50_95": 0.5855,
+        "mAP50": 0.8177,
+        "precision": 0.7688,
+        "recall": 0.7778
+      },
+      "rider": {
+        "mAP50_95": 0.2951,
+        "mAP50": 0.4447,
+        "precision": 0.4986,
+        "recall": 0.4
+      },
+      "car": {
+        "mAP50_95": 0.7146,
+        "mAP50": 0.9093,
+        "precision": 0.8468,
+        "recall": 0.8295
+      },
+      "truck": {
+        "mAP50_95": 0.4417,
+        "mAP50": 0.5634,
+        "precision": 0.5926,
+        "recall": 0.5537
+      },
+      "bus": {
+        "mAP50_95": 0.3064,
+        "mAP50": 0.4314,
+        "precision": 0.6091,
+        "recall": 0.3684
+      },
+      "train": {
+        "mAP50_95": 0.0,
+        "mAP50": 0.0,
+        "precision": 1.0,
+        "recall": 0.0
+      },
+      "motorcycle": {
+        "mAP50_95": 0.4092,
+        "mAP50": 0.6784,
+        "precision": 1.0,
+        "recall": 0.6345
+      },
+      "bicycle": {
+        "mAP50_95": 0.3368,
+        "mAP50": 0.5,
+        "precision": 0.6532,
+        "recall": 0.5
+      },
+      "traffic light": {
+        "mAP50_95": 0.4947,
+        "mAP50": 0.7232,
+        "precision": 0.6538,
+        "recall": 0.7169
+      },
+      "traffic sign": {
+        "mAP50_95": 0.5272,
+        "mAP50": 0.6826,
+        "precision": 0.7062,
+        "recall": 0.6419
+      }
+    },
+    "mAP50_95_8common": 0.4111,
+    "mAP50_8common": 0.5779
+  }
+}

@@ -1,0 +1,1350 @@
+{
+  "summary": {
+    "outside_frame_fixed": 15,
+    "deleted_lt20px": 104,
+    "relabeled": 2,
+    "deleted_audited_invalid": 5
+  },
+  "total_boxes_after": 1297,
+  "classes_after": {
+    "bus": 17,
+    "traffic light": 102,
+    "traffic sign": 164,
+    "car": 757,
+    "pedestrian": 140,
+    "truck": 55,
+    "train": 3,
+    "motorcycle": 17,
+    "rider": 17,
+    "bicycle": 25
+  },
+  "post_cleanup_rules": {},
+  "post_cleanup_hints": {
+    "an:Mép ảnh": 1,
+    "THuy:Mép ảnh": 1
+  },
+  "changes": [
+    {
+      "reviewer": "an",
+      "image": "014b8fc3-532a0660.jpg",
+      "orig_idx": 1,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Bus cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "014b8fc3-532a0660.jpg",
+      "orig_idx": 4,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        11.0,
+        30.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "014b8fc3-532a0660.jpg",
+      "orig_idx": 9,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        21.0,
+        6.1
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "014b8fc3-532a0660.jpg",
+      "orig_idx": 17,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.9,
+        16.5
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "014b8fc3-532a0660.jpg",
+      "orig_idx": 23,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by left frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "02f95a54-6494531c.jpg",
+      "orig_idx": 1,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        30.5,
+        11.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "02f95a54-6494531c.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        19.5,
+        38.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "02f95a54-6494531c.jpg",
+      "orig_idx": 15,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Truck cut by left frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "02f95a54-6494531c.jpg",
+      "orig_idx": 18,
+      "action": "relabel",
+      "from": "rider",
+      "to": "pedestrian",
+      "reason": "Person on sidewalk wheelchair, not riding bicycle/motorcycle"
+    },
+    {
+      "reviewer": "an",
+      "image": "02f95a54-6494531c.jpg",
+      "orig_idx": 20,
+      "action": "delete",
+      "label": "car",
+      "reason": "Cross-class duplicate (IoU 0.976) of #15 truck"
+    },
+    {
+      "reviewer": "an",
+      "image": "02f95a54-6494531c.jpg",
+      "orig_idx": 24,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        16.2,
+        41.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "06fb50bb-c8b0052e.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        7.7,
+        26.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "143fd83d-1fe9d322.jpg",
+      "orig_idx": 0,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        7.0,
+        18.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "143fd83d-1fe9d322.jpg",
+      "orig_idx": 1,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        10.9,
+        20.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "143fd83d-1fe9d322.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        10.0,
+        9.1
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "143fd83d-1fe9d322.jpg",
+      "orig_idx": 13,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        18.6,
+        7.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "143fd83d-1fe9d322.jpg",
+      "orig_idx": 14,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        5.7,
+        16.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "143fd83d-1fe9d322.jpg",
+      "orig_idx": 15,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        8.1,
+        16.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 0,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.9,
+        10.5
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 5,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 7,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        15.8,
+        17.8
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        15.3,
+        18.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 10,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        20.3,
+        6.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        16.2,
+        27.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 15,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        8.8,
+        12.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 16,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        14.2,
+        18.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "164df305-23530701.jpg",
+      "orig_idx": 17,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        14.3,
+        21.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "208501df-d458a3f8.jpg",
+      "orig_idx": 0,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        44.2,
+        18.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "208501df-d458a3f8.jpg",
+      "orig_idx": 2,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        12.8,
+        24.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "208501df-d458a3f8.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        16.6,
+        47.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "208501df-d458a3f8.jpg",
+      "orig_idx": 4,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        17.2,
+        17.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ab88494-3675cb8d.jpg",
+      "orig_idx": 1,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.8,
+        12.8
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ab88494-3675cb8d.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        13.7,
+        3.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ab88494-3675cb8d.jpg",
+      "orig_idx": 6,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        17.4,
+        14.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ab88494-3675cb8d.jpg",
+      "orig_idx": 7,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        25.7,
+        5.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ab88494-3675cb8d.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        9.0,
+        8.8
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ca4751b-e05a7a86.jpg",
+      "orig_idx": 4,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        8.7,
+        9.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "2ca4751b-e05a7a86.jpg",
+      "orig_idx": 5,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        8.7,
+        11.5
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 2,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        37.2,
+        12.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 5,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        11.6,
+        10.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        19.1,
+        20.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 10,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        7.5,
+        12.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        7.7,
+        17.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 15,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.8,
+        17.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "33883f58-f8a15c83.jpg",
+      "orig_idx": 16,
+      "action": "delete",
+      "label": "traffic light",
+      "reason": "Same-class duplicate (IoU 0.95) of #14"
+    },
+    {
+      "reviewer": "an",
+      "image": "35355e23-586152be.jpg",
+      "orig_idx": 10,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        14.2,
+        13.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "35355e23-586152be.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        22.6,
+        19.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 20,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 22,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        8.7,
+        23.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 24,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        14.2,
+        30.5
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 25,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        15.5,
+        38.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 26,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        10.4,
+        11.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 27,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        26.3,
+        12.1
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 28,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        17.6,
+        38.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "52d031ce-ba3df41b.jpg",
+      "orig_idx": 29,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        18.5,
+        32.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "59991f70-b32d4192.jpg",
+      "orig_idx": 10,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by left frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "59991f70-b32d4192.jpg",
+      "orig_idx": 11,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "7bbb1765-f346e91c.jpg",
+      "orig_idx": 1,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        7.7,
+        12.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7bbb1765-f346e91c.jpg",
+      "orig_idx": 2,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        7.8,
+        13.1
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7dcbac82-4b9d6609.jpg",
+      "orig_idx": 0,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        35.1,
+        12.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7dcbac82-4b9d6609.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.0,
+        27.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7dcbac82-4b9d6609.jpg",
+      "orig_idx": 14,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        44.8,
+        14.8
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7dcbac82-4b9d6609.jpg",
+      "orig_idx": 15,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        6.0,
+        8.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7dcbac82-4b9d6609.jpg",
+      "orig_idx": 22,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        12.9,
+        17.4
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "7dcbac82-4b9d6609.jpg",
+      "orig_idx": 23,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        12.1,
+        20.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 0,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.9,
+        27.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 1,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        16.3,
+        15.4
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 2,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        11.5,
+        14.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        6.5,
+        7.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 4,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        4.1,
+        6.5
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 5,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        3.6,
+        5.8
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 6,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        6.8,
+        12.4
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 7,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        6.6,
+        14.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        18.0,
+        14.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 10,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        10.8,
+        13.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        39.5,
+        17.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 12,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        17.4,
+        17.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "80658610-e01c1287.jpg",
+      "orig_idx": 13,
+      "action": "delete",
+      "label": "motorcycle",
+      "reason": "Cross-class duplicate (IoU 0.951) of #20 pedestrian; walking person, no motorcycle"
+    },
+    {
+      "reviewer": "an",
+      "image": "84328be4-05a85368.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        5.5,
+        8.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "84328be4-05a85368.jpg",
+      "orig_idx": 4,
+      "action": "relabel",
+      "from": "bus",
+      "to": "truck",
+      "reason": "White box delivery truck with cargo door, no passenger bus windows"
+    },
+    {
+      "reviewer": "an",
+      "image": "84328be4-05a85368.jpg",
+      "orig_idx": 5,
+      "action": "delete",
+      "label": "car",
+      "reason": "Cross-class duplicate (IoU 0.983) of #4 box delivery truck"
+    },
+    {
+      "reviewer": "an",
+      "image": "84328be4-05a85368.jpg",
+      "orig_idx": 12,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        6.3,
+        8.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "84328be4-05a85368.jpg",
+      "orig_idx": 13,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        15.0,
+        57.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 1,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Traffic light housing cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 2,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.2,
+        31.9
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        35.3,
+        11.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 5,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        9.0,
+        36.1
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 6,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        16.7,
+        21.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 7,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        11.1,
+        31.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        10.6,
+        47.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 9,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        17.7,
+        69.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        20.0,
+        45.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 12,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.4,
+        52.7
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 18,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car wheel/fender cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 26,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Pedestrian cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "908545b7-8ea3ec3c.jpg",
+      "orig_idx": 31,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        14.9,
+        41.4
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "a2999f45-78ce72d9.jpg",
+      "orig_idx": 10,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        11.1,
+        14.2
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "aaf01276-2e28db75.jpg",
+      "orig_idx": 4,
+      "action": "delete",
+      "label": "car",
+      "reason": "Ego-vehicle hood/dashboard across bottom edge (1275x217)"
+    },
+    {
+      "reviewer": "an",
+      "image": "b1463bac-ea427189.jpg",
+      "orig_idx": 2,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        9.2,
+        15.0
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "b1463bac-ea427189.jpg",
+      "orig_idx": 3,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        7.9,
+        12.6
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "b1c3f50d-b655989e.jpg",
+      "orig_idx": 2,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by right frame edge"
+    },
+    {
+      "reviewer": "an",
+      "image": "b1c3f50d-b655989e.jpg",
+      "orig_idx": 11,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        8.6,
+        9.3
+      ]
+    },
+    {
+      "reviewer": "an",
+      "image": "b1c3f50d-b655989e.jpg",
+      "orig_idx": 20,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Car cut by left frame edge"
+    },
+    {
+      "reviewer": "Lonh",
+      "image": "6b08751f-a29dcf6a.jpg",
+      "orig_idx": 1,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Front bumper cut by right frame edge"
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "0a0379a5-3870b241.jpg",
+      "orig_idx": 7,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        30.0,
+        17.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "0a0379a5-3870b241.jpg",
+      "orig_idx": 8,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        32.0,
+        18.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "1bb9155d-505f9656.jpg",
+      "orig_idx": 19,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        11.0,
+        34.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "1bb9155d-505f9656.jpg",
+      "orig_idx": 20,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        13.0,
+        29.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "4a7e3513-d24603d2.jpg",
+      "orig_idx": 12,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        17.0,
+        37.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "4a7e3513-d24603d2.jpg",
+      "orig_idx": 13,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        17.0,
+        18.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "4a7e3513-d24603d2.jpg",
+      "orig_idx": 14,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        30.0,
+        11.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "782d1ce7-55350b97.jpg",
+      "orig_idx": 0,
+      "action": "outside_frame",
+      "value": "true",
+      "reason": "Right rear bumper cut by right frame edge"
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "782d1ce7-55350b97.jpg",
+      "orig_idx": 15,
+      "action": "delete_lt20px",
+      "label": "motorcycle",
+      "size": [
+        17.0,
+        35.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "8ab15e87-0bed87cd.jpg",
+      "orig_idx": 14,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        12.0,
+        44.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "8ab15e87-0bed87cd.jpg",
+      "orig_idx": 15,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        10.0,
+        32.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "8ab15e87-0bed87cd.jpg",
+      "orig_idx": 16,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        14.0,
+        39.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "8ab15e87-0bed87cd.jpg",
+      "orig_idx": 17,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        13.0,
+        38.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "8ab15e87-0bed87cd.jpg",
+      "orig_idx": 18,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        13.0,
+        41.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "8ab15e87-0bed87cd.jpg",
+      "orig_idx": 19,
+      "action": "delete_lt20px",
+      "label": "pedestrian",
+      "size": [
+        16.0,
+        52.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "93f36599-bc4c9498.jpg",
+      "orig_idx": 18,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        16.0,
+        30.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "93f36599-bc4c9498.jpg",
+      "orig_idx": 19,
+      "action": "delete_lt20px",
+      "label": "traffic light",
+      "size": [
+        14.0,
+        20.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "98fab71c-c4939410.jpg",
+      "orig_idx": 16,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        33.0,
+        15.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "98fab71c-c4939410.jpg",
+      "orig_idx": 17,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        45.0,
+        17.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "98fab71c-c4939410.jpg",
+      "orig_idx": 18,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        18.0,
+        18.0
+      ]
+    },
+    {
+      "reviewer": "Thanh",
+      "image": "98fab71c-c4939410.jpg",
+      "orig_idx": 19,
+      "action": "delete_lt20px",
+      "label": "traffic sign",
+      "size": [
+        28.0,
+        18.0
+      ]
+    },
+    {
+      "reviewer": "THuy",
+      "image": "599e5ecf-b4f774b9.jpg",
+      "orig_idx": 3,
+      "action": "outside_frame",
+      "value": "false",
+      "reason": "Occluded by taxi in center of frame, not cut by frame edge"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# M32 Standardized BDD100K 10-Class Detection Schema
+# Matches M32_COCO_BDD100K_Mapping.md (class IDs 0..9).
+# Update `path` to your local dataset directory before running src/eval.py.
+
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: pedestrian
+  1: rider
+  2: car
+  3: truck
+  4: bus
+  5: train
+  6: motorcycle
+  7: bicycle
+  8: traffic light
+  9: traffic sign
