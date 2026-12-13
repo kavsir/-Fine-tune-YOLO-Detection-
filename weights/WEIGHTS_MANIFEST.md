@@ -1,5 +1,7 @@
 # M32 Weights Manifest & SHA-256 Checksums
 
+> **Download link (Google Drive)**: Toàn bộ các file trọng số `.pt` và thư mục OpenVINO INT8 (`.bin`/`.xml`) được lưu tại https://drive.google.com/drive/folders/1jeNfmne_AaTzcEqRzfYqkxShzzxYrmvD (không commit trực tiếp file nhị phân lớn lên Git).
+
 | Asset | Format | Size (MB) | SHA-256 (Key File) | Recommended Use Case |
 | :--- | :---: | :---: | :--- | :--- |
 | `M32_V5_best_yolo26.pt` | PyTorch FP16 | 50.63 | `1156a9e42c3f926a167570cd3d9fb5d3ae3cb7943d61ff31fe555136a04b4bbe` | Safety-critical Recall (#2 R=0.8440, Val=0.5878) |

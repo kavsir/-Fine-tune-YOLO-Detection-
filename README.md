@@ -72,6 +72,13 @@ python src/eval.py --weights weights/M32_V8_best_yolo26.pt --data configs/m32_cl
 python src/eval.py --weights weights/M32_V8_lite_yolo26s_int8_openvino_model --bench-source <thu_muc_anh> --benchmark-only
 ```
 
+### Tải Trọng số, Báo cáo & Tập `Test_300` (Google Drive)
+Do giới hạn dung lượng tệp nhị phân của Git, toàn bộ file trọng số (`.pt`, OpenVINO `.bin`), báo cáo (`.pptx`, `.docx`) và tập `Test_300` được lưu đồng bộ trên Google Drive của nhóm:
+- **Toàn bộ gói bàn giao (Drive)**: https://drive.google.com/drive/folders/1fHg4qAEQXLL2PuDhX9BuqGO0dk4hlhJW
+- **Thư mục Trọng số (`weights/` — 6 bộ trọng số chủ lực)**: https://drive.google.com/drive/folders/1jeNfmne_AaTzcEqRzfYqkxShzzxYrmvD
+- **Tập `Test_300` (`M32_Test_300.zip`, 300 ảnh + 300 nhãn chuẩn)**: https://drive.google.com/file/d/1G5tsFYIASpP1DZrB7LTyH3CnRKGkepoI/view
+- **Tài liệu Báo cáo & Slide (`docs/reports/`)**: https://drive.google.com/drive/folders/1sEOtfcnLcLvpMeDP4fcIYv0HSfR5ayzE
+
 ## 4. Ghi chú Bàn giao cho Thành viên Nhóm M32
 - **Thành (MVP & Kiểm thử đánh giá)**:
   - Trọng số khuyên dùng cho **MVP CPU/Web**: `weights/M32_V8_lite_yolo26s_int8_openvino_model` (`10.11 MB`, `15.09 FPS` @960px, đủ `10/10` lớp) hoặc `weights/M32_V8_best_yolo26_int8_openvino_model` (`25.26 MB`, `6.07 FPS`, ưu tiên chính xác cao). Nếu deploy có GPU dùng `weights/M32_V8_best_yolo26.pt`.
